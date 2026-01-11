@@ -7,6 +7,14 @@ const enPath = "/en/";
 
 <div class="flex gap-2 text-sm">
   <a
+    href={enPath}
+    class={`px-3 py-1 rounded ${
+      lang === "es" ? "bg-black text-white" : "border border-gray-300"
+    }`}
+  >
+    EN
+  </a>
+  <a
     href={esPath}
     class={`px-3 py-1 rounded ${
       lang === "en" ? "bg-black text-white" : "border border-gray-300"
@@ -15,12 +23,4 @@ const enPath = "/en/";
     ES
   </a>
 
-  <a
-    href={enPath}
-    class={`px-3 py-1 rounded ${
-      lang === "es" ? "bg-black text-white" : "border border-gray-300"
-    }`}
-  >
-    EN
-  </a>
 </div>
