@@ -1,0 +1,29 @@
+---
+import { GalleryImage } from "./GalleryImage";
+const { content } = Astro.props;
+
+const getGridClass = (aspectRatio: string) => {
+  if (aspectRatio === "portrait") return "row-span-2";
+  if (aspectRatio === "landscape") return "col-span-2";
+  return "";
+};
+---
+
+<section class="px-6 py-24 md:px-12 lg:px-20 bg-background">
+  <div class="mb-16 reveal">
+    <span class="mb-4 block font-sans text-[11px] uppercase tracking-[0.3em] text-muted-foreground">
+      {content.subtitle}
+    </span>
+    <h2 class="font-serif text-4xl font-light tracking-[-0.02em] text-foreground md:text-5xl lg:text-6xl">
+      {content.title}
+    </h2>
+  </div>
+
+  <div class="grid auto-rows-[200px] grid-cols-2 gap-4 md:auto-rows-[250px] md:grid-cols-3 lg:auto-rows-[300px] lg:grid-cols-4">
+    {content.images.map((image: any) => (
+      <div class={`${getGridClass(image.aspectRatio)} overflow-hidden`}>
+        <GalleryImage image={image} client:visible />
+      </div>
+    ))}
+  </div>
+</section>

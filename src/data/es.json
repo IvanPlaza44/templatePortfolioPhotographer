@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "tagline": "Fotografía de Bellas Artes",
+    "firstName": "Alexander",
+    "lastName": "Voss",
+    "description": "Capturando la esencia de momentos fugaces a través de la luz, la sombra y la emoción. Cada fotograma cuenta una historia que trasciende el tiempo.",
+    "buttonView": "Ver Portafolio",
+    "buttonContact": "Contacto",
+    "image": "/profile.png"
+  },
+  "portfolio": {
+    "title": "Portafolio",
+    "subtitle": "Trabajos Seleccionados",
+    "images": [
+      { "id": "1", "src": "/gallery1.png", "title": "Ethereal Light", "category": "Portrait", "aspectRatio": "portrait" },
+      { "id": "2", "src": "/gallery2.png", "title": "Urban Geometry", "category": "Architecture", "aspectRatio": "landscape" },
+      { "id": "3", "src": "/gallery3.png", "title": "Silent Objects", "category": "Still Life", "aspectRatio": "square" },
+      { "id": "4", "src": "/gallery4.png", "title": "Velvet Dreams", "category": "Fashion", "aspectRatio": "portrait" },
+      { "id": "5", "src": "/gallery5.png", "title": "Morning Mist", "category": "Landscape", "aspectRatio": "landscape" },
+      { "id": "6", "src": "/gallery6.png", "title": "The Gaze", "category": "Portrait", "aspectRatio": "portrait" },
+      { "id": "7", "src": "/gallery7.png", "title": "Concrete Poetry", "category": "Architecture", "aspectRatio": "square" },
+      { "id": "8", "src": "/gallery8.png", "title": "Noir Collection", "category": "Fashion", "aspectRatio": "landscape" }
+    ]
+  },
+  "footer": {
+    "tagline": "Creemos juntos",
+    "title": "¿Tienes un proyecto",
+    "titleItalic": "en mente?",
+    "button": "Iniciar Conversación",
+    "location": "Nueva York, NY"
+  }
+}
